@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taryn Weight | Experience designer and writer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F3EFE6'/%3E%3Ctext x='13' y='47' font-family='Georgia,serif' font-size='44' fill='%234A6378'%3ET%3C/text%3E%3Ccircle cx='49' cy='45' r='5' fill='%238B2A20'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taryn Weight | Experience designer and writer">
+<meta property="og:description" content="Portfolio of Taryn Weight: experience design, research and writing.">
+<!-- EDIT: after you publish the site, use the full web address of a share image (about 1200x630) -->
+<!-- <meta property="og:image" content="https://YOUR-SITE.com/images/share.jpg"> -->
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className+=' js'</script>
+<meta name="description" content="Portfolio of Taryn Weight, an experience designer and writer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="logo" href="#top">Taryn Weight<span>.</span></a>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HOME ================= -->
+<section class="hero">
+  <div class="hero-photo">
+    <div class="photo-slot">
+      <span><img src="images/HeaderPortrait.jpg" alt="Taryn Weight"><br><small>images/HeaderPortrait.jpg</small></span>
+    </div>
+    <h1 class="name">Taryn Weight<span>.</span></h1>
+  </div>
+
+  <div class="wrap hero-lower">
+    <div>
+      <span class="bar"></span>
+      <!-- EDIT: your simple title -->
+      <p class="big">I am a designer creating uplifting experience.</p>
+      <p class="avail">Open to internships in experiential marketing, luxury events, hospitality, and patient experience.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn ghost" href="#contact">Say hello</a>
+      </div>
+    </div>
+    <div class="side">
+      <div class="side-photo"><span><img src=images/Extra.jpg alt="beach">Add a photo</span></div>
+      <p class="blurb"></p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <p class="creds"><span>BYU Marriott School of Business</span><span>Experience Design & Management</span><span>Published in The Southern Quill</span><span>Positive Developer</span></p>
+  </div>
+
+  <div class="freeway">
+    <div class="wrap freeway-top">
+      <h2>Growing up by a freeway</h2>
+      <p>I used to watch cars go by and wonder about the people inside. Hover or tap on a car to hear a story.</p>
+    </div>
+
+    <div class="road" id="road">
+        <!-- Cars are buttons so they work with a keyboard too -->
+        <button class="car sedan lane1" style="--c:var(--offwhite);--w:var(--slate);--i:0;animation-duration:26s;animation-delay:-3s" aria-pressed="false" aria-label="Read the story of this driver"><span class="body"></span><span class="cab"></span><span class="wheel a"></span><span class="wheel b"></span></button>
+        <button class="car van lane1" style="--c:var(--sage);--i:1;animation-duration:26s;animation-delay:-11s" aria-pressed="false" aria-label="Read the story of this driver"><span class="body"></span><span class="cab"></span><span class="wheel a"></span><span class="wheel b"></span></button>
+        <button class="car coupe lane1" style="--c:var(--moss);--i:2;animation-duration:26s;animation-delay:-19.5s" aria-pressed="false" aria-label="Read the story of this driver"><span class="body"></span><span class="cab"></span><span class="wheel a"></span><span class="wheel b"></span></button>
+        <button class="car suv lane2" style="--c:var(--moss);--i:0;animation-duration:20s;animation-delay:-2s" aria-pressed="false" aria-label="Read the story of this driver"><span class="body"></span><span class="cab"></span><span class="wheel a"></span><span class="wheel b"></span></button>
+        <button class="car mini lane2" style="--c:var(--falu);--i:1;animation-duration:20s;animation-delay:-8s" aria-pressed="false" aria-label="Read the story of this driver"><span class="body"></span><span class="cab"></span><span class="wheel a"></span><span class="wheel b"></span></button>
+        <button class="car pickup lane2" style="--c:var(--sage);--i:2;animation-duration:20s;animation-delay:-14.5s" aria-pressed="false" aria-label="Read the story of this driver"><span class="body"></span><span class="cab"></span><span class="wheel a"></span><span class="wheel b"></span></button>
+    </div>
+
+    <div class="wrap">
+      <div class="story" id="story" aria-live="polite">
+        <p>Pick a car to discover who's inside and where they're going.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-band">
+  <div class="wrap">
+    <p class="q">What makes an experience valuable?</p>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section id="work">
+  <div class="wrap">
+    <span class="bar"></span>
+    <h2>Selected work</h2>
+    <p>A collection of case studies, research, and past internship work.</p>
+
+    <div class="filters" role="group" aria-label="Filter work">
+      <button data-f="all" aria-pressed="true">All</button>
+      <button data-f="case-studies" aria-pressed="false">Case Studies</button>
+      <button data-f="research" aria-pressed="false">Research</button>
+      <button data-f="internships" aria-pressed="false">Internships</button>
+    </div>
+
+    <div class="grid" id="grid">
+      <!-- A SMALL, STRONG SELECTION: three or four projects with large images read as more confident than many.
+           HOW TO ADD ONE: copy an <article> block, set data-cat to design, research or writing, and point the link at a project page
+           (copy any file in the "projects" folder and edit it). Replace the text inside .thumb with <img src="images/your-image.jpg" alt="...">.
+           WRITE THE ONE-LINE DESCRIPTION WITH SOMETHING SPECIFIC: a place, a number, a name.
+           Ideas for later: a retail-floor project (design) and your geographic empathy TA work (research). -->
+      <article class="card" data-cat="internships">
+        <div class="thumb"><span><img src=images/ChurchHistoryUX.jpg alt="Inside the Church History Library"></span></div>
+        <div class="info">
+          <p class="tag">Internships</p>
+          <h3>User Experience Testing</h3>
+          <p>Studying how people move through the Church History Library website and finding ways to improve it.</p>
+          <a class="more" href="projects/ux-testing.html">View the project</a>
+        </div>
+      </article>
+      <article class="card" data-cat="case-studies">
+        <div class="thumb"><span><img src=images/Y.jpg alt="Y Mountain"></span></div>
+        <div class="info">
+          <p class="tag">Case Studies</p>
+          <h3>Remodeling the Y Hike</h3>
+          <p>Using the design thinking process to turn a lackluster experience into something that connects people.</p>
+          <a class="more" href="projects/y-hike.html">View the project</a>
+        </div>
+      </article>
+      <article class="card" data-cat="research">
+        <div class="thumb"><span><img src=images/Theories.jpg alt="People enjoying an experience"></span></div>
+        <div class="info">
+          <p class="tag">Research</p>
+          <h3>Psychological Theories</h3>
+          <p>Theory briefs containing psychological theories and frameworks that can help shape experiences.</p>
+          <a class="more" href="projects/psychological-theories.html">View the project</a>
+        </div>
+      </article>
+      <article class="card" data-cat="case-studies">
+        <div class="thumb"><span><img src=images/gym.jpg alt="Gym interior"></span></div>
+        <div class="info">
+          <p class="tag">Case Studies</p>
+          <h3>Ridgeline Recreation Center</h3>
+          <p>A short case study using temporal discounting theory to explore gym attendance.</p>
+          <a class="more" href="projects/ridgeline.html">View the project</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap about">
+    <div class="photo">
+      <div class="frame" id="photoFrame">
+        <span><img src="images/About.jpg" alt="Taryn Weight"><br><small>images/About.jpg</small></span>
+      </div>
+      
+    </div>
+
+    <div>
+      <span class="bar"></span>
+      <h2>About Taryn</h2>
+      <p class="lead">When I was little, I lived by a freeway. I watched cars pass by from my window and wondered who was in each car. What were they like and what were their lives like? What had they experienced? 
+        <p>As I've grown up, personal experiences and memories have continued to interest me.</p>
+        <p>Now, I am a Junior in Experience Design and Management at the Marriott School of Business. I am currently learning how to design intentional experiences that connect people and build them up.</p>
+        <p>In my free time, I love reading, writing, running, hiking, and listening to music.</p>
+  </div>
+</section>
+
+<!-- ================= RESUME ================= -->
+<section id="resume">
+  <div class="wrap row">
+    <div>
+      <h2>My Resume</h2>
+    </div>
+    <a class="btn" href="resume.pdf" download="Taryn-Weight-Resume.pdf">Download my resume (PDF)</a>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap contact-row">
+    <div>
+      <h2>Get in touch</h2>
+      <p>If you're curious about how experiences impact us, I'd love to hear your story.</p>
+    </div>
+    <div class="links">
+      <div class="link-row">
+        <span class="label">Email</span>
+        <!-- I'm not sure if the email is working -->
+        <a id="email" href="mailto:taryn.weight@gmail.com">taryn.weight@gmail.com</a>
+        <button type="button" id="copy">Copy</button>
+      </div>
+      <div class="link-row">
+        <span class="label">LinkedIn</span>
+        <a href="https://www.linkedin.com/in/taryn-weight/" target="_blank" rel="noopener">LinkedIn<svg class="arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M5.5 3H13v7.5" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Taryn Weight<span style="color:var(--falu)">.</span></span>
+    <a href="#top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
